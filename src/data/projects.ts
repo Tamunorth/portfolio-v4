@@ -41,6 +41,15 @@ export const projects: Project[] = [
       "https://palomapos.com",
   },
   {
+    id: 17,
+    title: "StreamVies",
+    description:
+      "Stream bonding software for people who go live. Joins Wi-Fi, mobile data and phones into one stream, and sends it to YouTube, Twitch, Kick and Facebook at once. My own product, on Windows and Mac.",
+    image: "https://tamunorth.dev/projects/streamvies.jpg",
+    tags: ["Live Streaming", "Desktop", "SaaS"],
+    webLink: "https://streamvies.com/",
+  },
+  {
     id: 10,
     title: "Duffle",
     description:
